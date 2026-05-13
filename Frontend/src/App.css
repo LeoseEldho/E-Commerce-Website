@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+*{
+      font-family: "Reem Kufi", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+}
